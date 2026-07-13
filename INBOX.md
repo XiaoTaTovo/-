@@ -105,3 +105,13 @@
 - 关键结论：项目开始使用 `INBOX.md` 回收执行对话摘要，使用 `OUTBOX.md` 下发任务卡。
 - 已吸收到：`AGENTS.md`、`CONTEXT.md`、`TASKS.md`、`OUTBOX.md`。
 - 后续动作：优先领取并完成 `OUTBOX.md` 中的 T1 任务卡。
+
+### 2026-07-13 T12 GitHub 首次基线推送
+
+- GitHub 远端已确认并配置为 `git@github.com:XiaoTaTovo/-.git`，本地 `main` 已跟踪 `origin/main`。
+- 首个基线提交为 `f66a47f`，提交信息为 `feat: 建立 TI_Car 可用驱动与 CCS 工程基线`，已成功推送。
+- 已提交当前 CCS 主工程、SysConfig 源文件、`Users/` 自写驱动、T13 电机测试框架、关键引脚/PCB/赛题资料和协作文档。
+- 根 `README.md` 已说明目录职责、导入构建方法、UART 接线方向、硬件验证状态和电机供电安全边界。
+- `.gitignore` 已排除 `Debug/`、编译产物、本地 `.codex/.theia/.clangd`、旧空模板、商家整包、压缩包和上位机 EXE。
+- 已验证暂存清单无敏感口令或密钥，47 个文件总量约 5.3 MB，无 GitHub 大文件风险。
+- 主工程 Debug 构建通过；电机模块只标记为协议/TX 与 B/D 映射已验证，驱动板供电和可靠停车仍属于 T13 风险。
