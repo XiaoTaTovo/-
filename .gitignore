@@ -1,0 +1,100 @@
+# TI_Car Git ignore baseline
+
+# CCS / Eclipse generated build outputs
+**/Debug/
+**/Release/
+**/Objects/
+**/Listings/
+**/Exe/
+**/Obj/
+**/.launches/
+*.launch
+**/.clangd
+
+# Compiler and linker artifacts
+*.o
+*.obj
+*.d
+*.dep
+*.map
+*.out
+*.elf
+*.axf
+*.hex
+*.bin
+*.lib
+*.a
+*.lst
+*.su
+*.stackdump
+*.exe
+*.dll
+*.pdb
+
+# SysConfig / CCS transient caches
+*.syscfgbak
+.metadata/
+RemoteSystemsTempFiles/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.codex/
+**/.codex/
+**/.theia/
+*.swp
+*.swo
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs, temp files, and local environment
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.env
+.env
+.env.*
+
+# Secrets and signing keys, including third-party example keys
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Large downloaded archives should be curated before committing
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# AI workstation template directories are not part of the embedded build
+/MCP/
+/Projects/
+/Rules/
+/Skills/
+/WorkFlow/
+
+# The original TI empty template is kept locally only as a reference.
+/empty_mspm0g3507/
+
+# Bulky vendor examples and downloaded motor-board packages are reference
+# material, not part of the buildable TI_Car source baseline.
+/Docs/官方硬件驱动文件/
+/Docs/电机驱动板闭环固件及说明/
+/Docs/mspm0电机驱动板上位机.exe
+
+# Keep current CCS project metadata and SysConfig sources tracked:
+# - empty_mspm0g3507_nortos_ticlang/.project
+# - empty_mspm0g3507_nortos_ticlang/.cproject
+# - empty_mspm0g3507_nortos_ticlang/.ccsproject
+# - empty_mspm0g3507_nortos_ticlang/.settings/
+# - empty_mspm0g3507_nortos_ticlang/*.syscfg
+# - empty_mspm0g3507_nortos_ticlang/targetConfigs/
